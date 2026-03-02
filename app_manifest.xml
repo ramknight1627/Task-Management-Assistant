@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<app-manifest>
+    <backup-info>
+        <version>1</version>
+        <time>2026-03-02T22:43:57.565+05:30[Asia/Kolkata]</time>
+        <content-types>7</content-types>
+        <method>10100</method>
+        <milestone>DMO_M3_1</milestone>
+        <backup-key>684354195b77dbf1ebcc1930ba1654cd</backup-key>
+    </backup-info>
+    <account-info>
+        <dc>in</dc>
+        <scope-id>60065846234</scope-id>
+        <screen-name>ramachandran2410535_ssn</screen-name>
+    </account-info>
+    <app-meta-info>
+        <display-name>Task Management Assistant</display-name>
+        <link-name>task-management-assistant</link-name>
+        <id>418593000000024003</id>
+        <creation-time>1772469302000</creation-time>
+        <time-zone>America/Los_Angeles</time-zone>
+        <status>0</status>
+        <type>1</type>
+        <permission-model>C5</permission-model>
+        <blueprint-version>2.0</blueprint-version>
+        <application-owner>
+            <application-owner-email>ramachandran2410535@ssn.edu.in</application-owner-email>
+            <application-owner-zuid>60065843360</application-owner-zuid>
+        </application-owner>
+    </app-meta-info>
+    <chunks-info>
+        <meta prefix="/">
+            <chunk size="10624">meta.zds</chunk>
+        </meta>
+        <data prefix="data">
+            <chunk size="8709">data_1.zip</chunk>
+        </data>
+        <sync prefix="/">
+            <chunk size="827">sync.zip</chunk>
+        </sync>
+    </chunks-info>
+</app-manifest>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<info>
+    <basic-info>
+        <dc>in</dc>
+        <scope-id>60065846234</scope-id>
+        <screen-name>ramachandran2410535_ssn</screen-name>
+        <backup-method>10100</backup-method>
+        <backup-time>2026-03-02T22:43:57.565+05:30[Asia/Kolkata]</backup-time>
+        <milestone>DMO_M3_1</milestone>
+        <chunk-content-type>2</chunk-content-type>
+        <chunk-number>1</chunk-number>
+    </basic-info>
+    <app-meta-info>
+        <permission-model>C5</permission-model>
+        <application-name>Task Management Assistant</application-name>
+        <application-link-name>task-management-assistant</application-link-name>
+        <application-id>418593000000024003</application-id>
+        <application-creation-time>1772469302000</application-creation-time>
+        <application-time-zone>America/Los_Angeles</application-time-zone>
+        <application-status>0</application-status>
+        <application-type>1</application-type>
+        <application-blueprint-version>2.0</application-blueprint-version>
+        <backup-content-types>7</backup-content-types>
+        <backup-key>684354195b77dbf1ebcc1930ba1654cd</backup-key>
+        <backup-version>1</backup-version>
+    </app-meta-info>
+</info>
